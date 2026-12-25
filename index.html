@@ -1,0 +1,1147 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Whoof Agent | AI Business &amp; WhatsApp Suite</title>
+  <meta name="description" content="Aplikasi AI bisnis all-in-one: Custom AI Agent, WhatsApp Gateway, Kasirku, Keuangan & Pajak PPh 0.5%, Kalender, dan Radar Leads." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="icon" type="image/png" href="assets/whoof-logo.png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Ambient Spatial Background -->
+  <div class="spatial-bg" aria-hidden="true">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+    <div class="bg-icons-pattern"></div>
+    <div class="grid-overlay"></div>
+  </div>
+
+  <!-- Floating Glass Navbar -->
+  <header class="navbar-wrap">
+    <nav class="navbar glass-panel">
+      <a href="#top" class="brand">
+        <div class="brand-badge brand-logo-wrap">
+          <img src="assets/whoof-logo.png" alt="Whoof Agent Logo" class="brand-logo-img" />
+        </div>
+        <div class="brand-text">
+          <span class="brand-name">Whoof Agent</span>
+        </div>
+      </a>
+
+      <div class="nav-links" id="navLinks">
+        <a href="#solusi" class="nav-pill">Solusi</a>
+        <a href="#fitur" class="nav-pill">Fitur</a>
+        <a href="#preview" class="nav-pill">Demo UI</a>
+        <a href="#industri" class="nav-pill">Industri</a>
+        <a href="#harga" class="nav-pill">Harga</a>
+        <a href="#token-ai" class="nav-pill">Token AI</a>
+        <a href="panduan.html" class="nav-pill">Panduan</a>
+      </div>
+
+      <div class="nav-actions">
+        <a href="#harga" class="btn btn-teal btn-sm">Mulai Berlangganan</a>
+        <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Buka menu">
+          <span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero container">
+      <!-- Floating Service Ornaments (Right & Left on Desktop) -->
+      <div class="hero-ornaments" aria-hidden="true">
+        <!-- Right 1: WhatsApp Logo -->
+        <div class="ornament-card orn-right-1 glass-card-sm">
+          <div class="orn-layout">
+            <div class="orn-icon-box orn-teal">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor">
+                <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.77 14.12c-.24.68-1.41 1.3-1.95 1.38-.5.08-1.13.11-1.82-.11-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.8-4.18-4.95-4.37-.14-.19-1.18-1.57-1.18-2.99 0-1.42.74-2.12 1-2.41.26-.29.57-.36.76-.36h.55c.18 0 .42-.07.66.5.24.58.82 2 .89 2.15.07.15.12.32.02.51-.1.19-.15.31-.29.48-.14.17-.3.38-.43.51-.14.14-.29.3-.13.59.17.29.74 1.22 1.59 1.98 1.1.98 2.02 1.28 2.31 1.43.29.14.46.12.63-.07.17-.19.72-.84.91-1.13.19-.29.38-.24.64-.14.26.1 1.67.79 1.95.93.29.14.48.22.55.34.07.12.07.69-.17 1.37z"/>
+              </svg>
+            </div>
+            <div>
+              <div class="orn-head">WhatsApp Gateway</div>
+              <div class="orn-val">• Terhubung</div>
+              <div class="orn-sub">Auto-reply &amp; Chat</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right 2: Keuangan & Pajak -->
+        <div class="ornament-card orn-right-2 glass-card-sm">
+          <div class="orn-layout">
+            <div class="orn-icon-box orn-blue">
+              <svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M3 3v18h18"/>
+                <path d="m19 9-5 5-4-4-3 3"/>
+              </svg>
+            </div>
+            <div>
+              <div class="orn-head">Keuangan &amp; Pajak</div>
+              <div class="orn-val text-teal">+Rp 18.430.000</div>
+              <div class="orn-sub">PPh 0.5% Otomatis</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right 3: Multi-Model AI -->
+        <div class="ornament-card orn-right-3 glass-card-sm">
+          <div class="orn-layout">
+            <div class="orn-icon-box orn-violet">
+              <svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="6" y="6" width="12" height="12" rx="3"/>
+                <path d="M9 1v3M15 1v3M9 20v3M15 20v3M20 9h3M20 14h3M1 9h3M1 14h3"/>
+                <path d="m12 9 1 2 2 1-2 1-1 2-1-2-2-1 2-1 1-2z" fill="currentColor" stroke="none"/>
+              </svg>
+            </div>
+            <div>
+              <div class="orn-head">Multi-Model AI</div>
+              <div class="orn-val">Gemini • GPT • Claude</div>
+              <div class="orn-sub">Custom Agent Aktif</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Left 1: Radar Leads -->
+        <div class="ornament-card orn-left-1 glass-card-sm">
+          <div class="orn-layout">
+            <div class="orn-icon-box orn-teal">
+              <svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="9"/>
+                <circle cx="12" cy="12" r="5"/>
+                <circle cx="12" cy="12" r="1.5" fill="currentColor"/>
+                <path d="m12 12 6-6"/>
+              </svg>
+            </div>
+            <div>
+              <div class="orn-head">Radar Leads</div>
+              <div class="orn-val">12 Prospek Baru</div>
+              <div class="orn-sub">Siap Follow-Up</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Left 2: Kasirku / Mesin Kasir POS -->
+        <div class="ornament-card orn-left-2 glass-card-sm">
+          <div class="orn-layout">
+            <div class="orn-icon-box orn-blue">
+              <svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4 2v20l2-1 2 1 2-1 2 1 2-1 2 1 2-1 2 1V2l-2 1-2-1-2 1-2-1-2 1-2-1-2 1Z"/>
+                <path d="M8 7h8M8 11h8M8 15h5"/>
+              </svg>
+            </div>
+            <div>
+              <div class="orn-head">Kasirku POS</div>
+              <div class="orn-val">42 Transaksi</div>
+              <div class="orn-sub">Sync Pembukuan</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-inner">
+        <div class="hero-badges">
+        <span class="badge badge-violet">v2.4.0</span>
+        <span class="badge badge-teal"><span class="dot-pulse"></span> Gemini AI &amp; WA Gateway Ready</span>
+        <span class="badge badge-blue">💻 Khusus Windows (Sementara)</span>
+      </div>
+
+      <h1 class="hero-title">
+        Kelola Bisnis, Chat WA &amp; Keuangan
+        <span class="text-gradient">Dalam Satu Aplikasi.</span>
+      </h1>
+
+      <p class="hero-subtitle">
+        <strong>Whoof Agent</strong> adalah aplikasi desktop &amp; workspace bisnis all-in-one yang menggabungkan
+        AI Agent pintar, WhatsApp Gateway terintegrasi, Kasirku, Rekapan Keuangan otomatis (termasuk PPh 0.5%),
+        Kalender, dan Radar Leads—dengan penyimpanan lokal yang super cepat dan privat.
+      </p>
+
+      <div class="hero-cta">
+        <a href="#harga" class="btn btn-teal btn-lg">
+          Dapatkan Aplikasi Sekarang
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+        <a href="#preview" class="btn btn-glass btn-lg">
+          Coba Preview Interaktif
+        </a>
+      </div>
+
+      <div class="hero-stats">
+        <div class="stat-pill glass-card-sm">
+          <span class="stat-val">8 Modul</span>
+          <span class="stat-lbl">Terintegrasi</span>
+        </div>
+        <div class="stat-pill glass-card-sm">
+          <span class="stat-val">100% Lokal</span>
+          <span class="stat-lbl">Privasi &amp; Backup JSON</span>
+        </div>
+        <div class="stat-pill glass-card-sm">
+          <span class="stat-val">PPh 0.5%</span>
+          <span class="stat-lbl">Hitung Pajak Otomatis</span>
+        </div>
+        <div class="stat-pill glass-card-sm">
+          <span class="stat-val">Update Rutin</span>
+          <span class="stat-lbl">Fitur Terus Berkembang</span>
+        </div>
+      </div>
+      </div>
+
+      <!-- Target Market Highlight (Prominent) -->
+      <div class="trust-strip glass-panel">
+        <h3 class="trust-heading">Dirancang Khusus untuk Berbagai Skala Bisnis</h3>
+        <div class="trust-pills">
+          <a href="#industri" class="trust-pill">
+            <span class="tp-icon">🛍️</span>
+            <span class="tp-text">Toko Online &amp; Retail</span>
+          </a>
+          <a href="#industri" class="trust-pill">
+            <span class="tp-icon">🏥</span>
+            <span class="tp-text">Klinik &amp; Jasa</span>
+          </a>
+          <a href="#industri" class="trust-pill">
+            <span class="tp-icon">🎨</span>
+            <span class="tp-text">Agensi Kreatif</span>
+          </a>
+          <a href="#industri" class="trust-pill">
+            <span class="tp-icon">☕</span>
+            <span class="tp-text">UMKM &amp; Kuliner</span>
+          </a>
+          <a href="#industri" class="trust-pill">
+            <span class="tp-icon">💼</span>
+            <span class="tp-text">Konsultan &amp; Freelancer</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Spatial Pro UI Preview -->
+    <section class="preview-section container" id="preview">
+      <div class="section-head">
+        <span class="badge badge-blue">Interactive Showcase</span>
+        <h2>Tampilan Nyata <span class="text-gradient">Aplikasi Whoof Agent</span></h2>
+        <p>Klik tab menu di bawah untuk menjelajahi modul-modul yang ada di dalam aplikasi Whoof Agent.</p>
+      </div>
+
+      <div class="spatial-window-frame">
+        <!-- Floating Left Sidebar (Mirrors User Screenshot) -->
+        <aside class="app-sidebar glass-panel">
+          <div class="app-profile-pill">
+            <div class="mini-avatar">
+              <img src="assets/whoof-logo.png" alt="Whoof Agent" class="logo-fit" />
+            </div>
+            <div class="mini-profile-info">
+              <span class="mini-name">Whoof Agent</span>
+              <span class="mini-handle">@whoof.agent</span>
+            </div>
+          </div>
+
+          <div class="sidebar-menu" role="tablist" aria-label="Modul Aplikasi">
+            <button class="side-item active" data-tab="keuangan" role="tab" aria-selected="true">
+              <span class="side-icon">💼</span> Keuangan
+            </button>
+            <button class="side-item" data-tab="agent" role="tab" aria-selected="false">
+              <span class="side-icon">🤖</span> Agent
+            </button>
+            <button class="side-item" data-tab="chatwa" role="tab" aria-selected="false">
+              <span class="side-icon">💬</span> Chat WA
+            </button>
+            <button class="side-item" data-tab="kasirku" role="tab" aria-selected="false">
+              <span class="side-icon">🧾</span> Kasirku
+            </button>
+            <button class="side-item" data-tab="radar" role="tab" aria-selected="false">
+              <span class="side-icon">🎯</span> Radar Leads
+            </button>
+            <button class="side-item" data-tab="kalender" role="tab" aria-selected="false">
+              <span class="side-icon">📅</span> Kalender
+            </button>
+          </div>
+        </aside>
+
+        <!-- Main App Window -->
+        <div class="app-main glass-panel">
+          <!-- Top Pill Navigation -->
+          <div class="app-topbar">
+            <div class="app-pill-tabs">
+              <button class="top-pill" data-tab="agent">Agent</button>
+              <button class="top-pill" data-tab="chatwa">Chat WA</button>
+              <button class="top-pill" data-tab="kalender">Kalender</button>
+              <button class="top-pill" data-tab="kasirku">Kasirku</button>
+              <button class="top-pill active" data-tab="keuangan">Keuangan</button>
+              <button class="top-pill" data-tab="radar">Radar Leads</button>
+            </div>
+            <div class="app-topbar-actions">
+              <button class="icon-circle-btn" id="togglePrivacyBtn" title="Sembunyikan / Tampilkan Nominal">
+                <svg id="eyeIcon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M17.94 17.94A10.07 10.07 0 0 1 12 20c-7 0-11-8-11-8a18.45 18.45 0 0 1 5.06-5.94M9.9 4.24A9.12 9.12 0 0 1 12 4c7 0 11 8 11 8a18.5 18.5 0 0 1-2.16 3.19m-6.72-1.07a3 3 0 1 1-4.24-4.24"/>
+                  <line x1="1" y1="1" x2="23" y2="23"/>
+                </svg>
+              </button>
+              <span class="status-chip-ok"><span class="dot-pulse"></span> Terhubung</span>
+            </div>
+          </div>
+
+          <!-- Dynamic App Content -->
+          <div class="app-workspace">
+            <!-- Left Identity & System Card -->
+            <div class="app-left-col glass-inner">
+              <div class="brand-header-box">
+                <div class="logo-circle">
+                  <img src="assets/whoof-logo.png" alt="Whoof Agent" class="logo-fit" />
+                </div>
+                <div>
+                  <h3>Whoof Agent</h3>
+                  <p class="owner-text">Owner: Alfian</p>
+                  <p class="handle-text">@whoof.agent</p>
+                </div>
+              </div>
+
+              <div class="sys-status-box">
+                <div class="sys-title">STATUS APLIKASI &amp; SISTEM</div>
+                <div class="sys-row">
+                  <span>Versi Aplikasi</span>
+                  <span class="badge badge-violet sm">v2.4.0 • Spatial Pro</span>
+                </div>
+                <div class="sys-row">
+                  <span>Mesin AI Aktif</span>
+                  <span class="text-teal">Gemini 3.5 Flash</span>
+                </div>
+                <div class="sys-row">
+                  <span>WhatsApp Gateway</span>
+                  <span class="text-teal">• Terhubung</span>
+                </div>
+                <div class="sys-row">
+                  <span>Penyimpanan Lokal</span>
+                  <span>340.3 KB</span>
+                </div>
+              </div>
+
+              <div class="sys-actions-grid">
+                <span class="mini-btn glass-btn-teal">Backup Data</span>
+                <span class="mini-btn glass-btn-neutral">Restore Data</span>
+              </div>
+            </div>
+
+            <!-- Right Tabbed Content -->
+            <div class="app-right-col" id="appTabContent">
+              <!-- Default Tab: Keuangan -->
+              <div class="tab-panel active" data-panel="keuangan">
+                <div class="panel-header-row">
+                  <span class="pill-title">📊 Rekapan Keuangan &amp; Laporan</span>
+                  <span class="hint-text">Klik ikon mata di kanan atas untuk toggle privasi</span>
+                </div>
+
+                <div class="finance-grid">
+                  <div class="fin-card fin-teal">
+                    <div class="fin-top">
+                      <span class="fin-tag tag-teal">Pemasukan</span>
+                      <span class="fin-arrow">↗</span>
+                    </div>
+                    <div class="fin-amount" data-real="Rp 24.850.000" data-masked="Rp ••••••">Rp 24.850.000</div>
+                    <div class="fin-sub text-teal">42 transaksi masuk</div>
+                    <div class="fin-bar"><div class="bar-fill fill-teal" style="width: 78%"></div></div>
+                    <div class="fin-foot">Omzet tercatat bulan ini</div>
+                  </div>
+
+                  <div class="fin-card fin-rose">
+                    <div class="fin-top">
+                      <span class="fin-tag tag-rose">Pengeluaran</span>
+                      <span class="fin-arrow">↘</span>
+                    </div>
+                    <div class="fin-amount" data-real="Rp 6.420.000" data-masked="Rp ••••••">Rp 6.420.000</div>
+                    <div class="fin-sub text-rose">14 transaksi keluar</div>
+                    <div class="fin-bar"><div class="bar-fill fill-rose" style="width: 32%"></div></div>
+                    <div class="fin-foot">Biaya operasional</div>
+                  </div>
+
+                  <div class="fin-card fin-blue">
+                    <div class="fin-top">
+                      <span class="fin-tag tag-blue">Laba &amp; Pajak</span>
+                      <span class="fin-arrow">🧾</span>
+                    </div>
+                    <div class="fin-amount" data-real="Rp 18.430.000" data-masked="Rp ••••••">Rp 18.430.000</div>
+                    <div class="fin-sub text-blue" data-real="PPh 0.5%: Rp 124.250" data-masked="PPh 0.5%: Rp ••••••">PPh 0.5%: Rp 124.250</div>
+                    <div class="fin-bar"><div class="bar-fill fill-blue" style="width: 64%"></div></div>
+                    <div class="fin-foot">Estimasi laba bersih</div>
+                  </div>
+                </div>
+
+                <div class="bottom-widgets">
+                  <div class="widget-box glass-inner">
+                    <div class="widget-head">
+                      <span>📅 Kalender</span>
+                      <span class="widget-chip">Desember 2026</span>
+                    </div>
+                    <div class="mini-cal-grid">
+                      <span class="cal-day sun">Min</span><span class="cal-day">Sen</span><span class="cal-day">Sel</span><span class="cal-day">Rab</span><span class="cal-day">Kam</span><span class="cal-day">Jum</span><span class="cal-day">Sab</span>
+                      <span class="cal-num muted"></span><span class="cal-num muted"></span><span class="cal-num">1</span><span class="cal-num">2</span><span class="cal-num">3</span><span class="cal-num">4</span><span class="cal-num">5</span>
+                      <span class="cal-num sun">6</span><span class="cal-num">7</span><span class="cal-num">8</span><span class="cal-num">9</span><span class="cal-num">10</span><span class="cal-num">11</span><span class="cal-num">12</span>
+                      <span class="cal-num sun">13</span><span class="cal-num">14</span><span class="cal-num">15</span><span class="cal-num">16</span><span class="cal-num">17</span><span class="cal-num">18</span><span class="cal-num">19</span>
+                      <span class="cal-num sun">20</span><span class="cal-num active-day">21</span><span class="cal-num">22</span><span class="cal-num">23</span><span class="cal-num">24</span><span class="cal-num">25</span><span class="cal-num">26</span>
+                    </div>
+                  </div>
+
+                  <div class="widget-box glass-inner">
+                    <div class="widget-head">
+                      <span>💬 History Chat</span>
+                      <span class="badge badge-teal sm">3 chat aktif</span>
+                    </div>
+                    <div class="chat-list">
+                      <div class="chat-item active-chat">
+                        <div class="chat-av">F</div>
+                        <div class="chat-body">
+                          <div class="chat-name">Fian <span class="chat-time">19.46</span></div>
+                          <div class="chat-msg">itu aja ?</div>
+                        </div>
+                      </div>
+                      <div class="chat-item">
+                        <div class="chat-av">R</div>
+                        <div class="chat-body">
+                          <div class="chat-name">Raka • Order #104 <span class="chat-time">18.12</span></div>
+                          <div class="chat-msg">AI Agent: Invoice sudah dikirim ya kak!</div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Tab: Agent -->
+              <div class="tab-panel" data-panel="agent">
+                <div class="panel-header-row">
+                  <span class="pill-title">🤖 Custom AI Agent (Gemini Powered)</span>
+                  <span class="badge badge-teal sm">Aktif &amp; Siap Pakai</span>
+                </div>
+                <div class="module-showcase-card glass-inner">
+                  <h4>Asisten Bisnis Otomatis yang Memahami Brand Anda</h4>
+                  <p>Latih Custom Agent dengan katalog produk, SOP layanan, dan gaya bahasa brand Anda. Agent dapat membalas chat pelanggan, membuat ringkasan omzet harian, hingga membantu follow-up leads secara otomatis.</p>
+                  <div class="feature-chips">
+                    <span>✓ Custom System Prompt</span>
+                    <span>✓ Integrasi API Gemini</span>
+                    <span>✓ Multi-Role Agent</span>
+                    <span>✓ Auto-Context Brand</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Tab: Chat WA -->
+              <div class="tab-panel" data-panel="chatwa">
+                <div class="panel-header-row">
+                  <span class="pill-title">💬 WhatsApp Gateway Terintegrasi</span>
+                  <span class="badge badge-teal sm">• Terhubung</span>
+                </div>
+                <div class="module-showcase-card glass-inner">
+                  <h4>Kelola Chat Pelanggan Tanpa Pindah Aplikasi</h4>
+                  <p>Hubungkan nomor WhatsApp bisnis Anda langsung ke workspace Whoof Agent. Pantau riwayat chat, aktifkan balasan cerdas berbasis AI, dan sinkronkan pesanan langsung ke Kasirku.</p>
+                  <div class="feature-chips">
+                    <span>✓ Live History Chat</span>
+                    <span>✓ AI Auto-Reply</span>
+                    <span>✓ Notifikasi Real-time</span>
+                    <span>✓ Status Koneksi Stabil</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Tab: Kasirku -->
+              <div class="tab-panel" data-panel="kasirku">
+                <div class="panel-header-row">
+                  <span class="pill-title">🧾 Kasirku (POS &amp; Transaksi)</span>
+                  <span class="badge badge-blue sm">Sync ke Keuangan</span>
+                </div>
+                <div class="module-showcase-card glass-inner">
+                  <h4>Catat Transaksi Cepat &amp; Otomatis Masuk Pembukuan</h4>
+                  <p>Setiap transaksi di Kasirku langsung tercatat ke modul Keuangan sebagai Pemasukan lengkap dengan perhitungan omzet dan estimasi pajak UMKM PPh 0.5%.</p>
+                  <div class="feature-chips">
+                    <span>✓ Input Order Cepat</span>
+                    <span>✓ Auto-Sync Omzet</span>
+                    <span>✓ Rekap Harian/Bulanan</span>
+                    <span>✓ Export Laporan</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Tab: Radar Leads -->
+              <div class="tab-panel" data-panel="radar">
+                <div class="panel-header-row">
+                  <span class="pill-title">🎯 Radar Leads &amp; Prospek</span>
+                  <span class="badge badge-violet sm">Lead Pipeline</span>
+                </div>
+                <div class="module-showcase-card glass-inner">
+                  <h4>Lacak Prospek Potensial &amp; Jangan Lewatkan Closing</h4>
+                  <p>Radar Leads membantu Anda mengumpulkan, menyaring, dan memantau calon pelanggan potensial agar tim atau AI Agent bisa melakukan follow-up di waktu yang tepat.</p>
+                  <div class="feature-chips">
+                    <span>✓ Tracking Status Lead</span>
+                    <span>✓ Prioritas Prospek</span>
+                    <span>✓ Terhubung ke Chat WA</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Tab: Kalender -->
+              <div class="tab-panel" data-panel="kalender">
+                <div class="panel-header-row">
+                  <span class="pill-title">📅 Kalender &amp; Agenda Bisnis</span>
+                  <span class="badge badge-blue sm">Desember 2026</span>
+                </div>
+                <div class="module-showcase-card glass-inner">
+                  <h4>Jadwal Meeting, Deadline &amp; Follow-up Terstruktur</h4>
+                  <p>Atur agenda harian, jadwal pengiriman, dan pengingat follow-up klien dalam kalender glassmorphism yang bersih dan mudah dipantau setiap hari.</p>
+                  <div class="feature-chips">
+                    <span>✓ Tampilan Bulanan</span>
+                    <span>✓ Pengingat Agenda</span>
+                    <span>✓ Sinkron dengan Leads</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Problem vs Solution (Cekat-style 2-Column Comparison) -->
+    <section class="compare-section container" id="solusi">
+      <div class="section-head">
+        <span class="badge badge-rose">Masalah vs Solusi</span>
+        <h2>Berhenti Kehilangan Pembeli Karena <span class="text-gradient">Operasional Manual</span></h2>
+        <p>Lihat perbedaan alur kerja bisnis sebelum dan sesudah menggunakan ekosistem Whoof Agent.</p>
+      </div>
+
+      <div class="compare-grid">
+        <div class="compare-card compare-bad glass-panel">
+          <div class="compare-head">
+            <span class="badge badge-rose sm">Tanpa Whoof Agent</span>
+            <h3>Operasional Terpisah &amp; Lambat</h3>
+          </div>
+          <ul class="compare-list">
+            <li><span class="icon-bad">✕</span> Chat WhatsApp menumpuk &amp; telat dibalas di luar jam kerja</li>
+            <li><span class="icon-bad">✕</span> Prospek potensial lupa di-follow up karena tercecer</li>
+            <li><span class="icon-bad">✕</span> Catat transaksi kasir &amp; hitung pajak PPh 0.5% manual di Excel</li>
+            <li><span class="icon-bad">✕</span> Harus langganan 4–5 aplikasi berbeda setiap bulan</li>
+          </ul>
+        </div>
+
+        <div class="compare-card compare-good glass-panel">
+          <div class="compare-head">
+            <span class="badge badge-teal sm">Dengan Whoof Agent</span>
+            <h3>Terpusat, Cepat &amp; Otomatis</h3>
+          </div>
+          <ul class="compare-list">
+            <li><span class="icon-good">✓</span> Custom AI Agent siap membantu balas chat WA 24/7</li>
+            <li><span class="icon-good">✓</span> Radar Leads memantau prospek agar tidak ada yang terlewat</li>
+            <li><span class="icon-good">✓</span> Kasirku otomatis masuk laporan Keuangan &amp; hitung PPh 0.5%</li>
+            <li><span class="icon-good">✓</span> 8 modul bisnis tergabung dalam satu aplikasi lokal yang aman</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Alternating 2-Column Feature Showcase (Cekat-style) -->
+    <section class="features-section container" id="fitur">
+      <div class="section-head">
+        <span class="badge badge-teal">Fitur Unggulan</span>
+        <h2>Semua Alat Pertumbuhan Bisnis dalam <span class="text-gradient">Satu Workspace</span></h2>
+        <p>Susunan fitur yang saling terhubung dari chat masuk, prospek, transaksi kasir, hingga laporan laba bersih.</p>
+      </div>
+
+      <div class="alt-features">
+        <!-- Row 1 -->
+        <div class="alt-row">
+          <div class="alt-text">
+            <span class="badge badge-violet sm">01 • AI &amp; Custom Agent</span>
+            <h3>Asisten AI yang Paham Produk &amp; Gaya Bahasa Brand Anda</h3>
+            <p>Buat Custom Agent sesuai kebutuhan tim—dari Customer Service, asisten copywriting, hingga analis keuangan. Mendukung multi-model AI (Gemini, GPT, Claude, DeepSeek).</p>
+            <ul class="alt-bullets">
+              <li>✓ Bisa pakai API Key pribadi atau Top-Up Token siap pakai</li>
+              <li>✓ Respon natural sesuai konteks bisnis Anda</li>
+            </ul>
+          </div>
+          <div class="alt-visual glass-panel">
+            <div class="visual-mini-card glass-inner">
+              <div class="vm-row"><span>🤖 Custom Agent CS</span><span class="badge badge-teal sm">Aktif</span></div>
+              <p class="vm-quote">"Halo kak! Produk ready stok ya, total estimasi + ongkir sudah kami siapkan. Mau langsung dibuatkan invoice?"</p>
+              <div class="vm-tags"><span>Gemini</span><span>GPT</span><span>Claude</span><span>DeepSeek</span></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Row 2 -->
+        <div class="alt-row alt-reverse">
+          <div class="alt-text">
+            <span class="badge badge-teal sm">02 • WhatsApp Gateway &amp; Radar Leads</span>
+            <h3>Tangkap Setiap Prospek &amp; Kelola Chat WA Lebih Rapi</h3>
+            <p>Hubungkan WhatsApp Gateway langsung di workspace tanpa pindah tab. Pantau riwayat chat dan tandai prospek potensial di Radar Leads agar closing rate meningkat.</p>
+            <ul class="alt-bullets">
+              <li>✓ Status koneksi real-time &amp; riwayat chat terstruktur</li>
+              <li>✓ Terhubung ke Kalender untuk jadwal follow-up</li>
+            </ul>
+          </div>
+          <div class="alt-visual glass-panel">
+            <div class="visual-mini-card glass-inner">
+              <div class="vm-row"><span>💬 WhatsApp Gateway</span><span class="text-teal">• Terhubung</span></div>
+              <div class="vm-lead-item"><span>🎯 Lead #104 — Raka</span><span class="badge badge-blue sm">Siap Closing</span></div>
+              <div class="vm-lead-item"><span>🎯 Lead #105 — Dina</span><span class="badge badge-violet sm">Follow-Up</span></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Row 3 -->
+        <div class="alt-row">
+          <div class="alt-text">
+            <span class="badge badge-blue sm">03 • Kasirku, Keuangan &amp; Privasi</span>
+            <h3>Transaksi Kasir Langsung Jadi Laporan Laba &amp; Pajak PPh 0.5%</h3>
+            <p>Setiap pemasukan dan pengeluaran tercatat otomatis. Dilengkapi Mode Privasi satu klik untuk menyembunyikan nominal (Rp ••••••) serta Backup &amp; Restore data lokal.</p>
+            <ul class="alt-bullets">
+              <li>✓ Hitung omzet, biaya operasional &amp; PPh 0.5% otomatis</li>
+              <li>✓ Data tersimpan lokal, cepat, dan aman di perangkat Anda</li>
+            </ul>
+          </div>
+          <div class="alt-visual glass-panel">
+            <div class="visual-mini-card glass-inner">
+              <div class="vm-row"><span>📊 Rekapan Bulan Ini</span><span class="badge badge-teal sm">Mode Privasi Ready</span></div>
+              <div class="vm-fin-row"><span>Pemasukan</span><strong class="text-teal">Rp 24.850.000</strong></div>
+              <div class="vm-fin-row"><span>Pengeluaran</span><strong class="text-rose">Rp 6.420.000</strong></div>
+              <div class="vm-fin-row"><span>Laba &amp; PPh 0.5%</span><strong class="text-blue">Rp 18.430.000</strong></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Industry Solutions (Cekat-style 4-Column Grid) -->
+    <section class="industry-section container" id="industri">
+      <div class="section-head">
+        <span class="badge badge-blue">Solusi Industri</span>
+        <h2>Fleksibel untuk <span class="text-gradient">Berbagai Jenis Usaha</span></h2>
+        <p>Apapun bidang bisnis Anda, modul Whoof Agent dapat langsung disesuaikan dengan alur kerja tim Anda.</p>
+      </div>
+
+      <div class="industry-grid">
+        <article class="industry-card glass-panel">
+          <div class="feat-icon teal-glow">🛍️</div>
+          <h3>Online Shop &amp; Retail</h3>
+          <p>Jawab pertanyaan stok via WA, catat pesanan di Kasirku, dan pantau omzet harian dalam satu layar.</p>
+        </article>
+        <article class="industry-card glass-panel">
+          <div class="feat-icon blue-glow">🏥</div>
+          <h3>Klinik &amp; Jasa</h3>
+          <p>Atur jadwal reservasi di Kalender, kelola prospek pasien/klien di Radar Leads, dan kirim reminder.</p>
+        </article>
+        <article class="industry-card glass-panel">
+          <div class="feat-icon violet-glow">🎨</div>
+          <h3>Agensi &amp; Studio</h3>
+          <p>Gunakan multi-agent AI untuk riset &amp; konten, pisahkan biaya proyek, dan pantau margin keuntungan.</p>
+        </article>
+        <article class="industry-card glass-panel">
+          <div class="feat-icon emerald-glow">☕</div>
+          <h3>UMKM &amp; Kuliner</h3>
+          <p>Catat transaksi kasir cepat dengan perhitungan otomatis PPh Final 0.5% tanpa pusing akuntansi rumit.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Testimonials / Impact (Cekat-style 3-Column) -->
+    <section class="testi-section container" id="testimoni">
+      <div class="section-head">
+        <span class="badge badge-teal">Dampak Nyata</span>
+        <h2>Lebih Efisien, Lebih Banyak <span class="text-gradient">Transaksi Tercatat</span></h2>
+      </div>
+
+      <div class="testi-grid">
+        <article class="testi-card glass-panel">
+          <span class="badge badge-teal sm">Respon Chat &lt; 5 Detik</span>
+          <p class="testi-quote">"Sebelumnya admin kewalahan balas WA malam hari. Setelah pakai Custom Agent &amp; WA Gateway, pertanyaan dasar langsung terjawab rapi."</p>
+          <div class="testi-author">
+            <strong>Rizky Pratama</strong>
+            <span>Owner Toko Aksesoris Digital</span>
+          </div>
+        </article>
+
+        <article class="testi-card glass-panel">
+          <span class="badge badge-blue sm">Hemat 4 Jam/Hari</span>
+          <p class="testi-quote">"Fitur Kasirku yang langsung nyambung ke Keuangan dan PPh 0.5% bikin rekap akhir bulan selesai dalam hitungan menit."</p>
+          <div class="testi-author">
+            <strong>Nadia Kusuma</strong>
+            <span>Founder Studio Desain</span>
+          </div>
+        </article>
+
+        <article class="testi-card glass-panel">
+          <span class="badge badge-violet sm">Privasi Terjaga</span>
+          <p class="testi-quote">"Suka banget sama tampilan gelapnya yang nyaman dan tombol sembunyikan nominal saat lagi buka aplikasi di kafe atau meeting."</p>
+          <div class="testi-author">
+            <strong>Dimas Wijaya</strong>
+            <span>Konsultan Bisnis UMKM</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Why Spatial Pro -->
+    <section class="why-section container" id="keunggulan">
+      <div class="why-box glass-panel">
+        <div class="why-content">
+          <span class="badge badge-violet">Kenapa Whoof Agent?</span>
+          <h2>Dibangun untuk Kecepatan, Privasi &amp; Kenyamanan Visual</h2>
+          <p>Berbeda dari software bisnis konvensional yang kaku dan penuh iklan, Whoof Agent hadir dengan antarmuka modern yang tenang di mata, responsif, dan bebas biaya sewa server yang membengkak.</p>
+          <ul class="why-list">
+            <li><span class="check-teal">✓</span> <strong>Desain Modern &amp; Nyaman di Mata:</strong> Fokus bekerja lebih lama tanpa lelah mata.</li>
+            <li><span class="check-teal">✓</span> <strong>API Key Milik Sendiri:</strong> Kontrol penuh atas penggunaan AI &amp; biaya token Gemini Anda.</li>
+            <li><span class="check-teal">✓</span> <strong>Tanpa Ketergantungan Cloud Pihak Ketiga:</strong> Data transaksi &amp; profil brand tetap di tangan Anda.</li>
+            <li><span class="check-teal">✓</span> <strong>Siap Pakai untuk Banyak Jenis Usaha:</strong> Studio kreatif, toko online, jasa, hingga agensi.</li>
+          </ul>
+        </div>
+        <div class="why-metrics">
+          <div class="metric-card glass-inner">
+            <span class="metric-num text-teal">8-in-1</span>
+            <span class="metric-desc">Modul bisnis tergabung dalam satu workspace terpadu</span>
+          </div>
+          <div class="metric-card glass-inner">
+            <span class="metric-num text-blue">&lt; 1 MB</span>
+            <span class="metric-desc">Penyimpanan lokal super efisien &amp; ringan dijalankan</span>
+          </div>
+          <div class="metric-card glass-inner">
+            <span class="metric-num text-violet">v2.4.0</span>
+            <span class="metric-desc">Pembaruan aktif &amp; dukungan teknologi AI terkini</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="pricing-section container" id="harga">
+      <div class="section-head">
+        <span class="badge badge-teal">Paket Lisensi Resmi</span>
+        <h2>Pilih Paket <span class="text-gradient">Whoof Agent</span> Sesuai Skala Bisnis</h2>
+        <p>Mulai dari Uji Coba Gratis (TRIAL) hingga lisensi multi-PC dan VIP Lifetime. Semua paket terhubung langsung dengan sistem lisensi Whoof Agent.</p>
+
+        <div class="early-bird-banner glass-card-sm">
+          <span class="badge badge-teal sm">Promo Early Bird</span>
+          <span>Bonus <strong>+500.000 Token AI Multi-Model</strong> gratis untuk 10 pendaftar pertama bulan ini!</span>
+        </div>
+
+        <div class="billing-toggle glass-card-sm" role="group" aria-label="Pilih siklus tagihan">
+          <button type="button" class="billing-btn active" data-billing="monthly">Bulanan</button>
+          <button type="button" class="billing-btn" data-billing="yearly">
+            Paket Hemat <span class="save-pill">3 Bln / Tahunan</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- 3 Paket Sewa Utama: STARTER, PRO, AGENCY -->
+      <div class="pricing-grid">
+        <!-- STARTER -->
+        <div class="price-card glass-panel">
+          <div class="price-head">
+            <span class="price-tier">STARTER • UMKM / Pemula</span>
+            <h3>Paket STARTER</h3>
+            <p>Solusi lengkap untuk mulai otomatisasi chat WA &amp; pembukuan usaha di 1 PC.</p>
+          </div>
+          <div class="price-amount">
+            <span class="currency">Rp</span>
+            <span class="num" data-monthly="79.000" data-yearly="79.000">79.000</span>
+            <span class="period">/ bulan</span>
+          </div>
+          <div class="billing-note" data-monthly="Aktif untuk 1 PC • Update aplikasi online" data-yearly="Rp 79.000 / bulan (1 PC)">Aktif untuk 1 PC • Update aplikasi online</div>
+          <ul class="price-features">
+            <li>1 PC Aktif</li>
+            <li>Hingga 2 Custom AI Agent + Knowledge Base (.TXT/.MD)</li>
+            <li>Auto-Reply WhatsApp 24/7 + Auto-Kirim Foto/Pricelist</li>
+            <li>Kasirku (Nota &amp; Struk) + Kalender Jadwal</li>
+            <li>Buku Kas Keuangan + Update Aplikasi Online</li>
+          </ul>
+          <button class="btn btn-glass btn-full open-order-btn" data-plan-base="Paket STARTER (1 PC)" data-monthly="Rp 79.000/bulan" data-yearly="Rp 79.000/bulan" data-plan="Paket STARTER (1 PC) — Rp 79.000/bulan">
+            Pilih Paket STARTER
+          </button>
+        </div>
+
+        <!-- PRO (Paling Laris) -->
+        <div class="price-card price-featured glass-panel">
+          <div class="popular-tag">Paling Laris</div>
+          <div class="price-head">
+            <span class="price-tier text-teal">PRO • Bisnis Aktif</span>
+            <h3>Paket PRO</h3>
+            <p>Fitur terlengkap dengan AI unlimited, Radar Leads, dan Backup API Failover.</p>
+          </div>
+          <div class="price-amount">
+            <span class="currency">Rp</span>
+            <span class="num" data-monthly="149.000" data-yearly="399.000">149.000</span>
+            <span class="period" data-monthly="/ bulan" data-yearly="/ 3 bulan">/ bulan</span>
+          </div>
+          <div class="billing-note" data-monthly="Atau hemat Rp 399.000 / 3 bulan" data-yearly="Paket Hemat 3 Bulan • Rp 133rb/bln">Atau hemat Rp 399.000 / 3 bulan</div>
+          <ul class="price-features">
+            <li>Semua fitur <strong>STARTER</strong></li>
+            <li>Unlimited Custom AI Agent + Agent Rekap Keuangan</li>
+            <li>Takeover Admin + Auto Follow-Up Client Terjadwal</li>
+            <li>Radar Leads (Pencari prospek otomatis + notif WA)</li>
+            <li>Suara Notifikasi Kustom</li>
+            <li>Backup API Failover (OpenAI, Groq, OpenRouter)</li>
+          </ul>
+          <button class="btn btn-teal btn-full open-order-btn" data-plan-base="Paket PRO" data-monthly="Rp 149.000/bulan" data-yearly="Rp 399.000/3 bulan" data-plan="Paket PRO — Rp 149.000/bulan">
+            Pilih Paket PRO
+          </button>
+        </div>
+
+        <!-- AGENCY / BISNIS -->
+        <div class="price-card glass-panel">
+          <div class="price-head">
+            <span class="price-tier text-violet">AGENCY • Multi-PC / Tahunan</span>
+            <h3>Paket AGENCY</h3>
+            <p>Untuk bisnis multi-cabang atau agensi yang butuh pemakaian di beberapa PC sekaligus.</p>
+          </div>
+          <div class="price-amount">
+            <span class="currency">Rp</span>
+            <span class="num" data-monthly="299.000" data-yearly="1.290.000">299.000</span>
+            <span class="period" data-monthly="/ bulan" data-yearly="/ tahun">/ bulan</span>
+          </div>
+          <div class="billing-note" data-monthly="Atau hemat Rp 1.290.000 / tahun" data-yearly="Paket Tahunan • Hemat > 60%">Atau hemat Rp 1.290.000 / tahun</div>
+          <ul class="price-features">
+            <li>Semua fitur <strong>PRO</strong></li>
+            <li>Bisa dipakai hingga <strong>3–5 PC / cabang</strong></li>
+            <li>Prioritas bantuan setup awal</li>
+            <li>Konsultasi implementasi via WhatsApp</li>
+            <li>Update aplikasi online gratis selama aktif</li>
+          </ul>
+          <button class="btn btn-glass btn-full open-order-btn" data-plan-base="Paket AGENCY (3-5 PC)" data-monthly="Rp 299.000/bulan" data-yearly="Rp 1.290.000/tahun" data-plan="Paket AGENCY (3-5 PC) — Rp 299.000/bulan">
+            Pilih Paket AGENCY
+          </button>
+        </div>
+      </div>
+
+      <!-- 2 Paket Tambahan: TRIAL (Gratis) & VIP (Lifetime) -->
+      <div class="pricing-extra-grid">
+        <!-- TRIAL -->
+        <div class="price-card price-extra glass-panel">
+          <div class="extra-top">
+            <div>
+              <span class="price-tier">TRIAL • Uji Coba Gratis 3–7 Hari</span>
+              <h3>Paket TRIAL</h3>
+            </div>
+            <div class="extra-price">
+              <span class="num">Gratis</span>
+              <span class="period">3–7 Hari</span>
+            </div>
+          </div>
+          <p class="extra-desc">Untuk calon pembeli mencoba langsung di PC mereka sebelum berlangganan.</p>
+          <ul class="extra-features">
+            <li>1 PC Aktif</li>
+            <li>Maks. 1 Custom AI Agent</li>
+            <li>Auto-Reply WA aktif selama masa trial</li>
+          </ul>
+          <button class="btn btn-glass btn-full open-order-btn" data-plan="Paket TRIAL (Gratis 3–7 Hari) — Rp 0">
+            Coba TRIAL Gratis
+          </button>
+        </div>
+
+        <!-- VIP (Lifetime) -->
+        <div class="price-card price-extra price-vip glass-panel">
+          <div class="popular-tag">Promo Terbatas</div>
+          <div class="extra-top">
+            <div>
+              <span class="price-tier text-teal">VIP • Lifetime / Sekali Bayar</span>
+              <h3>Paket VIP</h3>
+            </div>
+            <div class="extra-price">
+              <span class="num">Rp 1.990.000</span>
+              <span class="period">Sekali Bayar</span>
+            </div>
+          </div>
+          <p class="extra-desc">Semua fitur <strong>PRO</strong> aktif selamanya untuk 1 PC tanpa biaya bulanan.</p>
+          <ul class="extra-features">
+            <li>Semua fitur <strong>PRO</strong> aktif selamanya (1 PC)</li>
+            <li>Gratis update online selamanya</li>
+            <li>Tanpa biaya sewa bulanan lagi</li>
+          </ul>
+          <button class="btn btn-teal btn-full open-order-btn" data-plan="Paket VIP Lifetime (1 PC) — Rp 1.990.000">
+            Ambil Promo VIP Lifetime
+          </button>
+        </div>
+      </div>
+
+      <!-- Inline Checkout Panel (Langsung terbuka di bawah pilihan paket) -->
+      <div class="inline-checkout-wrap" id="inlineCheckout" hidden>
+        <div class="checkout-card glass-panel">
+          <button class="modal-close" id="closeCheckoutBtn" aria-label="Tutup kolom checkout">&times;</button>
+
+          <!-- Step 1: Form & Payment Method -->
+          <div id="modalStepForm">
+            <span class="badge badge-teal">Pembayaran &amp; Aktivasi</span>
+            <h3 id="modalTitle">Checkout Paket Sewa</h3>
+            <p class="modal-sub">Invoice dan notifikasi aktivasi lisensi akan dikirim ke email Anda setelah pembayaran dikonfirmasi.</p>
+
+            <form id="orderForm" class="order-form">
+              <div class="form-group">
+                <label for="planInput">Paket Dipilih</label>
+                <input type="text" id="planInput" readonly />
+              </div>
+
+              <div class="form-row-2">
+                <div class="form-group">
+                  <label for="buyerName">Nama / Brand</label>
+                  <input type="text" id="buyerName" placeholder="Alfian / Whoof Agent" required />
+                </div>
+                <div class="form-group">
+                  <label for="buyerWa">No. WhatsApp</label>
+                  <input type="tel" id="buyerWa" placeholder="081234567890" required />
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="buyerEmail">Email Aktif (Untuk Notifikasi Lisensi)</label>
+                <input type="email" id="buyerEmail" placeholder="nama@email.com" required />
+              </div>
+
+              <!-- Payment Method Selector -->
+              <div class="form-group">
+                <label>Metode Pembayaran</label>
+                <div class="pay-method-tabs" role="tablist">
+                  <button type="button" class="pay-tab active" data-pay="qris">QRIS (Semua E-Wallet &amp; Bank)</button>
+                  <button type="button" class="pay-tab" data-pay="transfer">Transfer Bank</button>
+                </div>
+              </div>
+
+              <!-- QRIS Box -->
+              <div class="pay-detail-box glass-inner active" id="payBoxQris">
+                <div class="qris-wrap">
+                  <div class="qris-box" aria-label="QRIS Merchant Whoof Agent">
+                    <svg viewBox="0 0 120 120" width="110" height="110" class="qris-svg">
+                      <rect width="120" height="120" rx="10" fill="#ffffff"/>
+                      <rect x="12" y="12" width="28" height="28" rx="4" fill="none" stroke="#111827" stroke-width="5"/>
+                      <rect x="20" y="20" width="12" height="12" fill="#111827"/>
+                      <rect x="80" y="12" width="28" height="28" rx="4" fill="none" stroke="#111827" stroke-width="5"/>
+                      <rect x="88" y="20" width="12" height="12" fill="#111827"/>
+                      <rect x="12" y="80" width="28" height="28" rx="4" fill="none" stroke="#111827" stroke-width="5"/>
+                      <rect x="20" y="88" width="12" height="12" fill="#111827"/>
+                      <rect x="50" y="16" width="8" height="8" fill="#111827"/>
+                      <rect x="62" y="26" width="8" height="8" fill="#111827"/>
+                      <rect x="48" y="48" width="24" height="24" rx="4" fill="#10b981"/>
+                      <rect x="16" y="52" width="10" height="10" fill="#111827"/>
+                      <rect x="30" y="60" width="8" height="8" fill="#111827"/>
+                      <rect x="82" y="54" width="10" height="10" fill="#111827"/>
+                      <rect x="96" y="66" width="10" height="10" fill="#111827"/>
+                      <rect x="54" y="84" width="12" height="12" fill="#111827"/>
+                      <rect x="74" y="92" width="14" height="10" fill="#111827"/>
+                      <rect x="94" y="86" width="12" height="18" fill="#111827"/>
+                    </svg>
+                  </div>
+                  <div class="qris-info">
+                    <span class="qris-merchant">WHOOF AGENT • QRIS</span>
+                    <p>Scan menggunakan GoPay, OVO, DANA, ShopeePay, BCA Mobile, atau m-Banking lainnya.</p>
+                    <span class="pay-amount-tag" id="payAmountDisplay">Total: -</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Bank Transfer Box -->
+              <div class="pay-detail-box glass-inner" id="payBoxTransfer">
+                <div class="bank-row">
+                  <div>
+                    <span class="bank-name">Bank BCA</span>
+                    <strong class="bank-acc" id="accNumber">3680 150 124</strong>
+                    <span class="bank-holder">a.n. Alfian Mahendra Putra</span>
+                  </div>
+                  <button type="button" class="btn btn-glass btn-sm copy-acc-btn" data-copy="3680150124">
+                    Salin
+                  </button>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="paymentProof">Upload Bukti Pembayaran (Opsional)</label>
+                <input type="file" id="paymentProof" accept="image/*,.pdf" class="file-input-glass" />
+              </div>
+
+              <button type="submit" class="btn btn-teal btn-full btn-lg" id="submitOrderBtn">
+                Konfirmasi Pembayaran
+              </button>
+            </form>
+          </div>
+
+          <!-- Step 2: Confirmation & Email Notification Status -->
+          <div id="modalStepSuccess" class="modal-success" hidden>
+            <div class="success-icon">✓</div>
+            <span class="badge badge-teal">Konfirmasi Diterima</span>
+            <h3>Pesanan Sedang Diproses</h3>
+            <p class="modal-sub" id="successEmailMsg">Notifikasi invoice &amp; aktivasi lisensi akan dikirim ke email Anda.</p>
+
+            <div class="invoice-summary glass-inner">
+              <div class="inv-row"><span>ID Pesanan</span><strong id="invOrderId">-</strong></div>
+              <div class="inv-row"><span>Paket</span><strong id="invPlan">-</strong></div>
+              <div class="inv-row"><span>Metode</span><strong id="invMethod">-</strong></div>
+              <div class="inv-row"><span>Email Tujuan</span><strong id="invEmail">-</strong></div>
+              <div class="inv-row"><span>Bukti Bayar</span><strong id="invProof">-</strong></div>
+            </div>
+
+            <div class="success-actions">
+              <a href="https://github.com/kamarmusic87-ai/Whoof-Agent/releases/download/v2.6.3/Whoof.Agent.Setup.2.6.3.exe" class="btn btn-teal btn-full" download>
+                Download Whoof Agent v2.6.3 (.exe)
+              </a>
+              <p class="hint-text" style="text-align: center; margin: 2px 0 4px;">Catatan: Aplikasi saat ini tersedia khusus untuk PC/Laptop Windows sementara waktu.</p>
+              <a href="panduan.html" class="btn btn-glass btn-full">Baca Panduan Memulai</a>
+              <button type="button" class="btn btn-glass btn-full" id="doneModalBtn">Selesai &amp; Tutup</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- AI Token Top-Up Service Section -->
+    <section class="token-section container" id="token-ai">
+      <div class="section-head">
+        <span class="badge badge-violet">Layanan Tambahan • Multi-Model AI</span>
+        <h2>Top-Up <span class="text-gradient">Token AI Multi-Model</span> Siap Pakai</h2>
+        <p>Satu saldo token untuk berbagai mesin AI terkemuka. Tidak perlu repot membuat banyak API Key atau kartu kredit internasional—langsung aktif di modul Agent, Custom Agent, dan Chat WA.</p>
+        <div class="ai-models-strip">
+          <span class="model-chip">✦ Google Gemini</span>
+          <span class="model-chip">◎ OpenAI GPT</span>
+          <span class="model-chip">◈ Anthropic Claude</span>
+          <span class="model-chip">◇ DeepSeek</span>
+          <span class="model-chip">⚡ Llama / Groq</span>
+        </div>
+      </div>
+
+      <div class="token-grid">
+        <div class="token-card glass-panel">
+          <div class="token-top">
+            <span class="badge badge-blue sm">1 Juta Token</span>
+            <span class="token-tag">Ringan</span>
+          </div>
+          <h3>Token Hemat</h3>
+          <p class="token-desc">Ideal untuk penggunaan AI harian ringan, balas chat CS dasar, dan ringkasan laporan.</p>
+          <div class="token-price">
+            <span class="currency">Rp</span>
+            <span class="num">25.000</span>
+            <span class="period">/ isi ulang</span>
+          </div>
+          <ul class="token-list">
+            <li>✓ Kuota 1.000.000 Token Multi-Model AI</li>
+            <li>✓ Pilih Gemini, GPT, Claude, atau DeepSeek</li>
+            <li>✓ Saldo tidak hangus selama sewa aktif</li>
+          </ul>
+          <button class="btn btn-glass btn-full open-order-btn" data-plan="Top-Up Token Multi-Model AI Hemat (1 Juta Token) — Rp 25.000">
+            Beli Token Hemat
+          </button>
+        </div>
+
+        <div class="token-card token-featured glass-panel">
+          <div class="popular-tag">Best Value</div>
+          <div class="token-top">
+            <span class="badge badge-teal sm">5 Juta Token</span>
+            <span class="token-tag">Populer</span>
+          </div>
+          <h3>Token Bisnis</h3>
+          <p class="token-desc">Cocok untuk toko online &amp; UMKM yang aktif memakai Custom Agent &amp; Auto-Reply WA setiap hari.</p>
+          <div class="token-price">
+            <span class="currency">Rp</span>
+            <span class="num">99.000</span>
+            <span class="period">/ isi ulang</span>
+          </div>
+          <ul class="token-list">
+            <li>✓ Kuota 5.000.000 Token Multi-Model AI</li>
+            <li>✓ Bebas ganti model AI di menu AI &amp; API</li>
+            <li>✓ Saldo tidak hangus selama sewa aktif</li>
+          </ul>
+          <button class="btn btn-teal btn-full open-order-btn" data-plan="Top-Up Token Multi-Model AI Bisnis (5 Juta Token) — Rp 99.000">
+            Beli Token Bisnis
+          </button>
+        </div>
+
+        <div class="token-card glass-panel">
+          <div class="token-top">
+            <span class="badge badge-violet sm">15 Juta Token</span>
+            <span class="token-tag">High Volume</span>
+          </div>
+          <h3>Token Agensi</h3>
+          <p class="token-desc">Kapasitas ekstra besar untuk agensi, multi-admin, dan ribuan interaksi chat pelanggan per bulan.</p>
+          <div class="token-price">
+            <span class="currency">Rp</span>
+            <span class="num">249.000</span>
+            <span class="period">/ isi ulang</span>
+          </div>
+          <ul class="token-list">
+            <li>✓ Kuota 15.000.000 Token Multi-Model AI</li>
+            <li>✓ Mendukung multi-agent beda model sekaligus</li>
+            <li>✓ Monitoring pemakaian token berkala</li>
+          </ul>
+          <button class="btn btn-glass btn-full open-order-btn" data-plan="Top-Up Token Multi-Model AI Agensi (15 Juta Token) — Rp 249.000">
+            Beli Token Agensi
+          </button>
+        </div>
+      </div>
+
+      <p class="token-footnote">
+        💡 <strong>Opsional:</strong> Jika Anda sudah memiliki API Key pribadi (Gemini, OpenAI, Claude, DeepSeek, dll.), Anda tetap bisa memasukkannya langsung di menu <strong>AI &amp; API</strong> tanpa perlu membeli paket token di atas.
+      </p>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq-section container" id="faq">
+      <div class="section-head">
+        <span class="badge badge-blue">FAQ</span>
+        <h2>Pertanyaan yang Sering Diajukan</h2>
+      </div>
+
+      <div class="faq-list">
+        <div class="faq-item glass-panel">
+          <button class="faq-question">
+            Apa keuntungan sistem berlangganan (sewa) Whoof Agent?
+            <span class="faq-plus">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>Dengan berlangganan, Anda tidak perlu membayar biaya upgrade saat versi besar (v3.x dan seterusnya) dirilis. Seluruh pembaruan fitur, peningkatan model AI, dan dukungan teknis selalu aktif selama masa sewa Anda.</p>
+          </div>
+        </div>
+
+        <div class="faq-item glass-panel">
+          <button class="faq-question">
+            Bagaimana keamanan data keuangan dan chat pelanggan saya?
+            <span class="faq-plus">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>Data disimpan secara lokal di perangkat Anda (Local-First), bukan di server pihak ketiga. Anda juga memiliki tombol Backup Data &amp; Restore Data kapan saja.</p>
+          </div>
+        </div>
+
+        <div class="faq-item glass-panel">
+          <button class="faq-question">
+            Bagaimana cara mendapatkan aplikasi setelah pembayaran?
+            <span class="faq-plus">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>Setelah melakukan pemesanan melalui tombol beli di atas, link download installer beserta kode lisensi dan panduan aktivasi akan langsung dikirimkan melalui WhatsApp / Email Anda.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer container">
+    <div class="footer-box glass-panel">
+      <div class="footer-left">
+        <div class="brand">
+          <div class="brand-badge brand-logo-wrap">
+            <img src="assets/whoof-logo.png" alt="Whoof Agent Logo" class="brand-logo-img" />
+          </div>
+          <div class="brand-text">
+            <span class="brand-name">Whoof Agent</span>
+          </div>
+        </div>
+        <p class="footer-desc">Aplikasi all-in-one untuk mengelola AI Agent, Chat WA, Kasir, dan Keuangan bisnis modern.</p>
+      </div>
+      <div class="footer-right">
+        <p>© 2026 Whoof Agent • @whoof.agent</p>
+        <p class="footer-note">Semua hak cipta dilindungi.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

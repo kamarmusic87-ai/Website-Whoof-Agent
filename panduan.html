@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Panduan &amp; Onboarding — Whoof Agent</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="icon" type="image/png" href="assets/whoof-logo.png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="spatial-bg" aria-hidden="true">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+    <div class="bg-icons-pattern"></div>
+    <div class="grid-overlay"></div>
+  </div>
+
+  <header class="navbar-wrap">
+    <nav class="navbar glass-panel">
+      <a href="index.html" class="brand">
+        <div class="brand-badge brand-logo-wrap">
+          <img src="assets/whoof-logo.png" alt="Whoof Agent Logo" class="brand-logo-img" />
+        </div>
+        <div class="brand-text">
+          <span class="brand-name">Whoof Agent</span>
+        </div>
+      </a>
+
+      <div class="nav-links">
+        <a href="index.html#fitur" class="nav-pill">Fitur</a>
+        <a href="index.html#harga" class="nav-pill">Harga</a>
+        <a href="index.html#token-ai" class="nav-pill">Token AI</a>
+        <a href="panduan.html" class="nav-pill">Panduan</a>
+      </div>
+
+      <div class="nav-actions">
+        <a href="index.html#harga" class="btn btn-teal btn-sm">Kembali ke Beranda</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container" style="padding: 56px 24px 80px;">
+    <div class="section-head">
+      <span class="badge badge-teal">Onboarding Pelanggan</span>
+      <h1>Panduan Cepat Memulai <span class="text-gradient">Whoof Agent</span></h1>
+      <p>Ikuti 4 langkah singkat berikut agar aplikasi, WhatsApp Gateway, dan Token AI Anda langsung siap digunakan dalam hitungan menit.</p>
+    </div>
+
+    <div class="features-grid" style="grid-template-columns: repeat(2, minmax(0, 1fr));">
+      <article class="feature-card glass-panel">
+        <div class="feat-icon teal-glow">1</div>
+        <h3>Instalasi &amp; Aktivasi Lisensi</h3>
+        <p>Unduh installer Whoof Agent (<strong>khusus PC/Laptop Windows sementara waktu</strong>), jalankan aplikasinya, lalu masukkan <strong>Email</strong> dan <strong>Kode Lisensi</strong> pada menu profil.</p>
+        <div style="margin-top: 16px;">
+          <a href="https://github.com/kamarmusic87-ai/Whoof-Agent/releases/download/v2.6.3/Whoof.Agent.Setup.2.6.3.exe" class="btn btn-teal btn-sm" download>
+            Download Whoof Agent v2.6.3 (.exe)
+          </a>
+        </div>
+      </article>
+
+      <article class="feature-card glass-panel">
+        <div class="feat-icon blue-glow">2</div>
+        <h3>Hubungkan WhatsApp Gateway</h3>
+        <p>Buka tab <strong>Chat WA</strong> di workspace, klik hubungkan perangkat, lalu scan QR Code menggunakan WhatsApp bisnis Anda hingga status berubah menjadi <strong>• Terhubung</strong>.</p>
+      </article>
+
+      <article class="feature-card glass-panel">
+        <div class="feat-icon violet-glow">3</div>
+        <h3>Aktifkan Token AI / API Key</h3>
+        <p>Masuk ke menu <strong>AI &amp; API</strong>, lalu tempelkan <strong>Token Key</strong> hasil top-up Anda (untuk Gemini, GPT, Claude, DeepSeek) atau masukkan API Key pribadi Anda.</p>
+      </article>
+
+      <article class="feature-card glass-panel">
+        <div class="feat-icon emerald-glow">4</div>
+        <h3>Backup Data Secara Berkala</h3>
+        <p>Karena Whoof Agent menyimpan data secara lokal demi privasi dan kecepatan, biasakan klik tombol <strong>Backup Data</strong> di panel kiri secara berkala.</p>
+      </article>
+    </div>
+
+    <!-- Panduan 5: Knowledge Base Custom AI Agent -->
+    <section class="glass-panel" style="margin-top: 28px; padding: 32px;">
+      <div style="display: flex; align-items: center; gap: 14px; margin-bottom: 14px; flex-wrap: wrap;">
+        <div class="feat-icon violet-glow" style="margin-bottom: 0;">5</div>
+        <div>
+          <span class="badge badge-teal sm">Panduan Custom Agent</span>
+          <h2 style="font-size: 24px; margin-top: 6px;">Cara Menyiapkan Knowledge Base Agent (<code>.TXT</code> / <code>.MD</code>)</h2>
+        </div>
+      </div>
+
+      <p style="color: var(--text-secondary); font-size: 14.5px; margin-bottom: 18px;">
+        Agar <strong>Custom AI Agent</strong> bisa menjawab pertanyaan pelanggan di WhatsApp secara akurat sesuai bisnis Anda, siapkan 1 file catatan teks berformat <strong><code>.txt</code></strong> atau <strong><code>.md</code></strong> lalu unggah di menu <strong>Custom Agent</strong>.
+      </p>
+
+      <div class="compare-grid" style="margin-bottom: 20px;">
+        <div class="glass-inner" style="padding: 20px;">
+          <h3 style="font-size: 16px; margin-bottom: 10px;">Isi Wajib di Knowledge Base</h3>
+          <ul class="extra-features" style="margin-bottom: 0;">
+            <li>Profil singkat bisnis, alamat &amp; jam operasional</li>
+            <li>Daftar produk/layanan lengkap beserta harga &amp; promo</li>
+            <li>Cara pemesanan, metode pembayaran &amp; estimasi pengiriman</li>
+            <li>FAQ (pertanyaan yang paling sering ditanyakan pembeli)</li>
+            <li>Gaya bahasa balasan (ramah, santai, atau formal) &amp; batasan AI</li>
+          </ul>
+        </div>
+
+        <div class="glass-inner" style="padding: 20px;">
+          <h3 style="font-size: 16px; margin-bottom: 10px;">Contoh Template <code>knowledge.txt</code></h3>
+          <pre style="font-size: 12px; line-height: 1.55; color: var(--text-primary); background: rgba(24,25,27,0.05); padding: 12px 14px; border-radius: 12px; overflow-x: auto; white-space: pre-wrap;"># PROFIL BISNIS
+Nama: Toko Kopi Nusantara
+Jam Buka: Senin–Sabtu, 08.00–20.00 WIB
+
+# PRODUK &amp; HARGA
+- Kopi Arabika Gayo 250g: Rp 65.000
+- Kopi Robusta Lampung 250g: Rp 45.000
+
+# CARA ORDER &amp; PEMBAYARAN
+Kirim format: Nama + Alamat + Pesanan.
+Pembayaran via QRIS atau Transfer BCA.
+
+# ATURAN BALASAN AI
+Jawab singkat, ramah, gunakan sapaan "Kak".
+Jika stok kosong atau komplain berat, arahkan ke Admin.</pre>
+        </div>
+      </div>
+
+      <p style="font-size: 13px; color: var(--text-muted);">
+        💡 <strong>Tips:</strong> Hindari teks yang terlalu bertele-tele. Gunakan poin-poin yang jelas agar AI lebih cepat memahami isi knowledge dan hemat pemakaian token.
+      </p>
+    </section>
+  </main>
+</body>
+</html>
