@@ -2313,3 +2313,25 @@ a {
     text-align: left;
   }
 }
+
+/* Floating WhatsApp Button */
+.wa-float-btn {
+  position: fixed;
+  right: 24px;
+  bottom: 24px;
+  width: 58px;
+  height: 58px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #25d366, #128c7e);
+  color: #ffffff;
+  display: grid;
+  place-items: center;
+  box-shadow: 0 12px 30px rgba(18, 140, 126, 0.42), 0 0 0 4px rgba(255, 255, 255, 0.85);
+  z-index: 90;
+  transition: transform 0.22s ease, box-shadow 0.22s ease;
+}
+
+.wa-float-btn:hover {
+  transform: translateY(-4px) scale(1.05);
+  box-shadow: 0 16px 36px rgba(18, 140, 126, 0.55), 0 0 0 4px rgba(255, 255, 255, 0.95);
+}
