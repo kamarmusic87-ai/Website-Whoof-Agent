@@ -124,9 +124,37 @@ document.addEventListener('DOMContentLoaded', () => {
     publicKey: ''
   };
 
-  let selectedPayMethod = 'qris';
+  // Opsional 3: Google Analytics 4 (isi Measurement ID Anda, contoh: 'G-XXXXXXXXXX')
+  const GA_MEASUREMENT_ID = '';
+
+  if (GA_MEASUREMENT_ID) {
+    const gaScript = document.createElement('script');
+    gaScript.async = true;
+    gaScript.src = `https://www.googletagmanager.com/gtag/js?id=${GA_MEASUREMENT_ID}`;
+    document.head.appendChild(gaScript);
+
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = function () { window.dataLayer.push(arguments); };
+    window.gtag('js', new Date());
+    window.gtag('config', GA_MEASUREMENT_ID);
+  }
+
+  function trackEvent(eventName, params = {}) {
+    if (typeof window.gtag === 'function') {
+      window.gtag('event', eventName, params);
+    }
+  }
+
+  document.querySelectorAll('a[download]').forEach((dlBtn) => {
+    dlBtn.addEventListener('click', () => {
+      trackEvent('download_app', { version: 'v2.6.5' });
+    });
+  });
+
+  let selectedPayMethod = 'transfer';
 
   function openInlineCheckout(planName, triggerBtn) {
+    trackEvent('select_plan', { plan: planName });
     planInput.value = planName;
     if (payAmountDisplay) {
       const parts = planName.split('—');
@@ -260,6 +288,7 @@ document.addEventListener('DOMContentLoaded', () => {
       }
 
       // Kirim ke webhook email / backend jika sudah dikonfigurasi
+      trackEvent('checkout_submit', { plan, method: methodLabel });
       if (EMAIL_WEBHOOK_URL) {
         try {
           await fetch(EMAIL_WEBHOOK_URL, {
