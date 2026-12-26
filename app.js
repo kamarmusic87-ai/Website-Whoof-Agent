@@ -217,6 +217,22 @@ document.addEventListener('DOMContentLoaded', () => {
       const methodLabel = selectedPayMethod === 'qris' ? 'QRIS' : 'Transfer Bank';
       const orderId = `INV-WF-${Date.now().toString().slice(-6)}`;
 
+      // Simpan data pesanan + bukti bayar ke Netlify Forms
+      const netlifyOrderId = document.getElementById('netlifyOrderId');
+      const netlifyPayMethod = document.getElementById('netlifyPayMethod');
+      if (netlifyOrderId) netlifyOrderId.value = orderId;
+      if (netlifyPayMethod) netlifyPayMethod.value = methodLabel;
+
+      try {
+        const formData = new FormData(orderForm);
+        await fetch('/', {
+          method: 'POST',
+          body: formData
+        });
+      } catch (err) {
+        console.warn('Netlify Forms gagal mengirim:', err);
+      }
+
       // Kirim ke EmailJS jika sudah dikonfigurasi
       if (EMAILJS_CONFIG.serviceId && EMAILJS_CONFIG.templateId && EMAILJS_CONFIG.publicKey) {
         try {

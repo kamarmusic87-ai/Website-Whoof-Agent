@@ -881,26 +881,31 @@
             <h3 id="modalTitle">Checkout Paket Sewa</h3>
             <p class="modal-sub">Invoice dan notifikasi aktivasi lisensi akan dikirim ke email Anda setelah pembayaran dikonfirmasi.</p>
 
-            <form id="orderForm" class="order-form">
+            <form id="orderForm" name="whoof-checkout" method="POST" data-netlify="true" netlify-honeypot="bot-field" enctype="multipart/form-data" class="order-form">
+              <input type="hidden" name="form-name" value="whoof-checkout" />
+              <input type="hidden" name="order_id" id="netlifyOrderId" />
+              <input type="hidden" name="payment_method" id="netlifyPayMethod" value="QRIS" />
+              <p hidden><label>Jangan diisi: <input name="bot-field" /></label></p>
+
               <div class="form-group">
                 <label for="planInput">Paket Dipilih</label>
-                <input type="text" id="planInput" readonly />
+                <input type="text" id="planInput" name="paket" readonly />
               </div>
 
               <div class="form-row-2">
                 <div class="form-group">
                   <label for="buyerName">Nama / Brand</label>
-                  <input type="text" id="buyerName" placeholder="Alfian / Whoof Agent" required />
+                  <input type="text" id="buyerName" name="nama" placeholder="Alfian / Whoof Agent" required />
                 </div>
                 <div class="form-group">
                   <label for="buyerWa">No. WhatsApp</label>
-                  <input type="tel" id="buyerWa" placeholder="081234567890" required />
+                  <input type="tel" id="buyerWa" name="whatsapp" placeholder="081234567890" required />
                 </div>
               </div>
 
               <div class="form-group">
                 <label for="buyerEmail">Email Aktif (Untuk Notifikasi Lisensi)</label>
-                <input type="email" id="buyerEmail" placeholder="nama@email.com" required />
+                <input type="email" id="buyerEmail" name="email" placeholder="nama@email.com" required />
               </div>
 
               <!-- Payment Method Selector -->
@@ -960,7 +965,7 @@
 
               <div class="form-group">
                 <label for="paymentProof">Upload Bukti Pembayaran (Opsional)</label>
-                <input type="file" id="paymentProof" accept="image/*,.pdf" class="file-input-glass" />
+                <input type="file" id="paymentProof" name="bukti_bayar" accept="image/*,.pdf" class="file-input-glass" />
               </div>
 
               <button type="submit" class="btn btn-teal btn-full btn-lg" id="submitOrderBtn">
