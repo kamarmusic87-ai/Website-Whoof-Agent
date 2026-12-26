@@ -119,9 +119,9 @@ document.addEventListener('DOMContentLoaded', () => {
 
   // Opsional 2: Isi kredensial EmailJS (gratis di emailjs.com) untuk kirim email otomatis ke pembeli
   const EMAILJS_CONFIG = {
-    serviceId: '',
-    templateId: '',
-    publicKey: ''
+    serviceId: 'service_sta3skp',
+    templateId: 'template_teikkr9',
+    publicKey: 'oxoaj-EF4slPqKh5o'
   };
 
   function trackEvent(eventName, params = {}) {
