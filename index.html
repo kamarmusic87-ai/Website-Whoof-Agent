@@ -320,7 +320,7 @@
                 <div class="sys-title">STATUS APLIKASI &amp; SISTEM</div>
                 <div class="sys-row">
                   <span>Versi Aplikasi</span>
-                  <span class="badge badge-violet sm">v2.4.0 • Spatial Pro</span>
+                  <span class="badge badge-violet sm">v2.6.6</span>
                 </div>
                 <div class="sys-row">
                   <span>Mesin AI Aktif</span>
@@ -736,8 +736,8 @@
         <p>Mulai dari Uji Coba Gratis (TRIAL) hingga lisensi multi-PC dan VIP Lifetime. Semua paket terhubung langsung dengan sistem lisensi Whoof Agent.</p>
 
         <div class="early-bird-banner glass-card-sm">
-          <span class="badge badge-teal sm">Promo Early Bird</span>
-          <span>Bonus <strong>+500.000 Token AI Multi-Model</strong> gratis untuk 10 pendaftar pertama bulan ini!</span>
+          <span class="badge badge-teal sm">Gratis Uji Coba</span>
+          <span>Tersedia <strong>Trial 3–7 Hari</strong> sebelum berlangganan • Data 100% tersimpan aman di PC Anda!</span>
         </div>
 
         <div class="billing-toggle glass-card-sm" role="group" aria-label="Pilih siklus tagihan">
@@ -917,6 +917,7 @@
                 <input type="email" id="buyerEmail" name="email" placeholder="nama@email.com" required />
               </div>
 
+              <div id="checkoutPaymentFields">
               <!-- Payment Method Selector -->
               <div class="form-group">
                 <label>Metode Pembayaran</label>
@@ -953,6 +954,7 @@
                 <label for="paymentProof">Upload Bukti Pembayaran (Opsional)</label>
                 <input type="file" id="paymentProof" name="bukti_bayar" accept="image/*,.pdf" class="file-input-glass" />
               </div>
+              </div>
 
               <button type="submit" class="btn btn-teal btn-full btn-lg" id="submitOrderBtn">
                 Konfirmasi Pembayaran
@@ -980,8 +982,8 @@
                 Download Whoof Agent
               </a>
               <p class="hint-text" style="text-align: center; margin: 2px 0 4px;">Catatan: Aplikasi saat ini tersedia khusus untuk PC/Laptop Windows sementara waktu.</p>
-              <a href="https://wa.me/6282321866113?text=Halo%20Admin%20Whoof%20Agent%2C%20saya%20butuh%20bantuan%20verifikasi%20%2F%20aktivasi%20lisensi." target="_blank" rel="noopener noreferrer" class="btn btn-glass btn-full">
-                Hubungi Admin WA (+62 823-2186-6113)
+              <a id="waConfirmOrderLink" href="https://wa.me/6282321866113?text=Halo%20Admin%20Whoof%20Agent%2C%20saya%20butuh%20bantuan%20verifikasi%20%2F%20aktivasi%20lisensi." target="_blank" rel="noopener noreferrer" class="btn btn-glass btn-full">
+                Kirim Konfirmasi / Bukti ke WA Admin (+62 823-2186-6113)
               </a>
               <a href="panduan.html" class="btn btn-glass btn-full">Baca Panduan Memulai</a>
               <button type="button" class="btn btn-glass btn-full" id="doneModalBtn">Selesai &amp; Tutup</button>

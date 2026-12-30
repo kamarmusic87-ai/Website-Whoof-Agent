@@ -104,6 +104,10 @@ document.addEventListener('DOMContentLoaded', () => {
   const doneModalBtn = document.getElementById('doneModalBtn');
   const planInput = document.getElementById('planInput');
   const payAmountDisplay = document.getElementById('payAmountDisplay');
+  const checkoutPaymentFields = document.getElementById('checkoutPaymentFields');
+  const modalTitle = document.getElementById('modalTitle');
+  const submitOrderBtn = document.getElementById('submitOrderBtn');
+  const waConfirmOrderLink = document.getElementById('waConfirmOrderLink');
   const orderForm = document.getElementById('orderForm');
   const modalStepForm = document.getElementById('modalStepForm');
   const modalStepSuccess = document.getElementById('modalStepSuccess');
@@ -138,12 +142,24 @@ document.addEventListener('DOMContentLoaded', () => {
 
   let selectedPayMethod = 'transfer';
 
+  let isTrialCheckout = false;
+
   function openInlineCheckout(planName, triggerBtn) {
     trackEvent('select_plan', { plan: planName });
+    isTrialCheckout = /trial/i.test(String(planName || ''));
     planInput.value = planName;
     if (payAmountDisplay) {
       const parts = planName.split('—');
       payAmountDisplay.textContent = parts[1] ? `Total: ${parts[1].trim()}` : planName;
+    }
+    if (checkoutPaymentFields) {
+      checkoutPaymentFields.hidden = isTrialCheckout;
+    }
+    if (modalTitle) {
+      modalTitle.textContent = isTrialCheckout ? 'Daftar Trial Gratis (3–7 Hari)' : 'Checkout Paket Sewa';
+    }
+    if (submitOrderBtn) {
+      submitOrderBtn.textContent = isTrialCheckout ? 'Minta Kode Trial Gratis' : 'Konfirmasi Pembayaran';
     }
 
     selectableCards.forEach((card) => card.classList.remove('selected'));
@@ -227,7 +243,9 @@ document.addEventListener('DOMContentLoaded', () => {
       const proofName = proofInput && proofInput.files.length > 0
         ? proofInput.files[0].name
         : 'Belum dilampirkan';
-      const methodLabel = selectedPayMethod === 'qris' ? 'QRIS' : 'Transfer Bank';
+      const methodLabel = isTrialCheckout
+        ? 'Trial Gratis'
+        : (selectedPayMethod === 'qris' ? 'QRIS' : 'Transfer Bank');
       const orderId = `INV-WF-${Date.now().toString().slice(-6)}`;
 
       // Simpan data pesanan + bukti bayar ke Netlify Forms
@@ -292,8 +310,16 @@ document.addEventListener('DOMContentLoaded', () => {
       document.getElementById('invMethod').textContent = methodLabel;
       document.getElementById('invEmail').textContent = email;
       document.getElementById('invProof').textContent = proofName;
-      document.getElementById('successEmailMsg').textContent =
-        `Notifikasi invoice & detail aktivasi lisensi akan dikirim langsung ke email ${email}.`;
+      document.getElementById('successEmailMsg').textContent = isTrialCheckout
+        ? `Permintaan Trial diterima! Kode lisensi Trial untuk ${email} akan segera dikirim ke email/WhatsApp Anda.`
+        : `Notifikasi invoice & detail aktivasi lisensi akan dikirim langsung ke email ${email}.`;
+
+      if (waConfirmOrderLink) {
+        const waText = isTrialCheckout
+          ? `Halo Admin Whoof Agent, saya baru mendaftar Trial Gratis:\n• ID: ${orderId}\n• Nama: ${name}\n• Email: ${email}\n• Paket: ${plan}`
+          : `Halo Admin Whoof Agent, saya sudah melakukan pemesanan:\n• ID: ${orderId}\n• Nama: ${name}\n• Email: ${email}\n• Paket: ${plan}\n• Metode: ${methodLabel}`;
+        waConfirmOrderLink.href = `https://wa.me/6282321866113?text=${encodeURIComponent(waText)}`;
+      }
 
       modalStepForm.hidden = true;
       modalStepSuccess.hidden = false;
