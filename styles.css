@@ -1749,6 +1749,16 @@ a {
   font-weight: 700;
 }
 
+.price-features li.feat-muted {
+  color: var(--text-muted);
+  opacity: 0.78;
+}
+
+.price-features li.feat-muted::before {
+  content: '✕';
+  color: var(--text-muted);
+}
+
 /* AI Token Top-Up Section */
 .token-section {
   padding: 20px 24px 80px;
