@@ -254,6 +254,39 @@ document.addEventListener('DOMContentLoaded', () => {
       if (netlifyOrderId) netlifyOrderId.value = orderId;
       if (netlifyPayMethod) netlifyPayMethod.value = methodLabel;
 
+      let issuedTrialKey = '';
+      if (isTrialCheckout) {
+        try {
+          const tRes = await fetch('/.netlify/functions/trial', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ email, name, wa }),
+          });
+          if (tRes.ok) {
+            const tData = await tRes.json();
+            if (tData?.ok && tData.licenseKey) issuedTrialKey = tData.licenseKey;
+          }
+        } catch (err) {
+          console.warn('Trial generator endpoint belum aktif:', err);
+        }
+      } else {
+        try {
+          const pRes = await fetch('/.netlify/functions/create-payment', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ orderId, email, name, wa, plan }),
+          });
+          if (pRes.ok) {
+            const pData = await pRes.json();
+            if (pData?.mode === 'midtrans' && pData.redirectUrl) {
+              window.open(pData.redirectUrl, '_blank', 'noopener');
+            }
+          }
+        } catch (err) {
+          console.warn('Payment gateway check skipped:', err);
+        }
+      }
+
       try {
         const formData = new FormData(orderForm);
         await fetch('/', {
@@ -281,7 +314,8 @@ document.addEventListener('DOMContentLoaded', () => {
                 buyer_wa: wa,
                 buyer_email: email,
                 payment_method: methodLabel,
-                proof_name: proofName
+                proof_name: issuedTrialKey ? `KODE TRIAL: ${issuedTrialKey}` : proofName,
+                license_key: issuedTrialKey || '-'
               }
             })
           });
@@ -297,7 +331,7 @@ document.addEventListener('DOMContentLoaded', () => {
           await fetch(EMAIL_WEBHOOK_URL, {
             method: 'POST',
             headers: { 'Content-Type': 'application/json' },
-            body: JSON.stringify({ orderId, plan, name, wa, email, method: methodLabel, proofName })
+            body: JSON.stringify({ orderId, plan, name, wa, email, method: methodLabel, proofName, licenseKey: issuedTrialKey })
           });
         } catch (err) {
           console.warn('Webhook email gagal dihubungi:', err);
@@ -309,9 +343,21 @@ document.addEventListener('DOMContentLoaded', () => {
       document.getElementById('invPlan').textContent = plan;
       document.getElementById('invMethod').textContent = methodLabel;
       document.getElementById('invEmail').textContent = email;
-      document.getElementById('invProof').textContent = proofName;
+      document.getElementById('invProof').textContent = issuedTrialKey ? 'Otomatis Aktif' : proofName;
+      const invLicRow = document.getElementById('invLicenseRow');
+      const invLicKey = document.getElementById('invLicenseKey');
+      if (invLicRow && invLicKey) {
+        if (issuedTrialKey) {
+          invLicKey.textContent = issuedTrialKey;
+          invLicRow.hidden = false;
+        } else {
+          invLicRow.hidden = true;
+        }
+      }
       document.getElementById('successEmailMsg').textContent = isTrialCheckout
-        ? `Permintaan Trial diterima! Kode lisensi Trial untuk ${email} akan segera dikirim ke email/WhatsApp Anda.`
+        ? (issuedTrialKey
+            ? `Kode Trial Gratis Anda sudah aktif! Masukkan Email (${email}) & Kode Lisensi di bawah ini ke aplikasi Whoof Agent.`
+            : `Permintaan Trial diterima! Kode lisensi Trial untuk ${email} akan segera dikirim ke email/WhatsApp Anda.`)
         : `Notifikasi invoice & detail aktivasi lisensi akan dikirim langsung ke email ${email}.`;
 
       if (waConfirmOrderLink) {
