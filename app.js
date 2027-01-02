@@ -136,7 +136,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   document.querySelectorAll('a[download]').forEach((dlBtn) => {
     dlBtn.addEventListener('click', () => {
-      trackEvent('download_app', { version: 'v2.6.6' });
+      trackEvent('download_app', { version: 'v2.6.7' });
     });
   });
 
